@@ -1,0 +1,40 @@
+# Environments & Secrets
+.env
+*.env.local
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Database & Generated Runtime Files
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/images/*
+backend/uploads/documents/*
+!backend/uploads/images/.gitkeep
+!backend/uploads/documents/.gitkeep
+reports/*.pdf
+!reports/.gitkeep
+
+# Optional YOLO weights
+*.pt
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
